@@ -2,6 +2,71 @@
   "month": "2026-11",
   "articles": [
     {
+      "id": "57140957e21a",
+      "title": "Ne plus recruter de designers juniors : ce que ça coûte",
+      "description": "Avec l'IA et l'accélération des livraisons, les équipes design recrutent des seniors et laissent les juniors à la porte. Or c'est aux côtés des plus expérimentés qu'un designer apprend ce qu'aucune guideline n'enseigne, de dire non à sa hiérarchie à défendre la valeur du design. Dans cet article,…",
+      "link": "https://www.media.thiga.co/designers-juniors-equipes-design",
+      "pubDate": "2026-11-30T10:08:51.000Z",
+      "source": "Thiga",
+      "sourceUrl": "https://www.media.thiga.co/rss.xml",
+      "categories": [
+        "Product Management",
+        "IA"
+      ],
+      "image": "https://www.media.thiga.co/hubfs/Article%20Justine.png",
+      "type": "blog"
+    },
+    {
+      "id": "99921a93b513",
+      "title": "School of Product 2026 - Comment l'État révolutionne le quotidien des agents publics",
+      "description": "Peut-on faire de bons produits numériques au sein de l'État ? Lors de la School of Product 2026 organisée par OCTO Technology, Camille Cazin, responsable opérationnelle de La Suite numérique à la DINUM, a répondu par l'exemple.",
+      "link": "https://blog.octo.com/school-of-product-2026-comment-letat-revolutionne-le-quotidien-des-agents-publics",
+      "pubDate": "2026-11-30T10:05:46.000Z",
+      "source": "Octo Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Product Management",
+        "DevOps",
+        "Cloud",
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "1330ad79a49d",
+      "title": "GenAI Days Nantes 2026",
+      "description": "Mardi 17 novembre, nous étions quelques commerciaux, consultants et directrice d'agence à nous rendre à la conférence GenAI Days à Nantes, plus précisément à l'Hôtel de Région des Pays de la Loire (rien que ça !)",
+      "link": "https://blog.ippon.fr/2026/11/30/genai-days-nantes-2026/",
+      "pubDate": "2026-11-30T08:42:55.000Z",
+      "source": "Ippon Technologies",
+      "sourceUrl": "https://blog.ippon.fr/feed/",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": "https://blog.ippon.fr/content/images/2026/11/cover-poster.png",
+      "type": "blog"
+    },
+    {
+      "id": "4c81535d5a6d",
+      "title": "« L'accessibilité n'arrive pas par hasard, elle s'organise » : à la rencontre de Tamara Sredojevic",
+      "description": "Pour Tamara Sredojevic, la parole des personnes concernées est le meilleur argument pour faire avancer l'accessibilité. Formation des juniors, conformité, design neuro-inclusif, IA, art : elle nous a livré un échange sincère et inspirant.",
+      "link": "https://www.elao.com/blog/methodo/voix-de-notre-veille/a-la-rencontre-de-tamara-sredojevic",
+      "pubDate": "2026-11-30T00:00:00.000Z",
+      "source": "Elao",
+      "sourceUrl": "https://www.elao.com/blog/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "b6fba0cee4b5",
       "title": "Symfony 8.2 est sorti : la version qui supprime du code",
       "description": "Symfony 8.2.0 est sorti le 28 novembre 2026. Pas de révolution, mais une version qui retire du code : celui que tout le monde finit par écrire à la main. On construit l'application d'inscription d'un meetup, et on croise en chemin 5 nouveautés : la page d'exception, les formulaires par attributs,…",
