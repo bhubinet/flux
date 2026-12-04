@@ -2,6 +2,173 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "696c82c2ebc4",
+      "title": "#364.exe - Strapi: Du JavaScript partout au content agent, la mutation continue par Julien Wittouck",
+      "description": "Pour l'épisode #364 je recevais Pierre Burgy. On en débrief avec Julien. 🎙️ Soutenez le podcast If This Then Dev ! 🎙️ Chaque contribution aide à maintenir et améliorer nos épisodes. Cliquez ici pour nous soutenir sur Tipeee 🙏 Retrouvez toutes les expertises de tous les experts et expertes…",
+      "link": "https://podcasts.audiomeans.fr/ifttd-if-this-then-dev-a6c7a443ffca/364-2032a642184b",
+      "pubDate": "2026-12-04T04:00:17.000Z",
+      "source": "IFTTD - If This Then Dev",
+      "sourceUrl": "https://feeds.audiomeans.fr/feed/03d88297-85c1-475f-a491-a6c7a443ffca.xml",
+      "categories": [
+        "Programmation",
+        "IA",
+        "Web"
+      ],
+      "image": "https://static.audiomeans.fr/img/podcast/b0f6c0ee-41d3-4406-9d0c-7ef45174c4b8.jpg",
+      "type": "podcast",
+      "audioUrl": "https://audio.audiomeans.fr/file/jnKxuEOkpA/6d409b97-430b-4404-98b2-2032a642184b.mp3?_=1796302817",
+      "duration": "12:44"
+    },
+    {
+      "id": "6c9bb7902dc4",
+      "title": "Clauder ou pas : les PM ont-ils le choix de l'IA ?",
+      "description": "En peu de temps, l'IA s'est imposée dans le travail des PM au point d'en devenir l'outil principal, sans qu'ils aient vraiment eu leur mot à dire. Quand presque tout le monde autour d'eux s'en sert déjà, ne pas s'y mettre ressemble vite à un risque. C'est de ce constat que partent Sophie Cukier et…",
+      "link": "https://www.media.thiga.co/clauder-ou-pas-pm-ia",
+      "pubDate": "2026-12-03T19:34:50.000Z",
+      "source": "Thiga",
+      "sourceUrl": "https://www.media.thiga.co/rss.xml",
+      "categories": [
+        "Product Management",
+        "IA"
+      ],
+      "image": "https://www.media.thiga.co/hubfs/Clauder%20ou%20pas%20_%20episode%201.png",
+      "type": "blog"
+    },
+    {
+      "id": "b27880e99c3a",
+      "title": "Quand les agents réalisent de plus en plus, comment l'équipe doit-elle évoluer ?",
+      "description": "Quand des agents réalisent de plus en plus, l'équipe doit changer de forme : assistance, délégation bornée ou orchestration. Quatre garanties ne bougent pas, seul change celui qui les porte. Des rôles prennent du poids, d'autres apparaissent, et un flux ne descend pas sous deux personnes. Les…",
+      "link": "https://blog.octo.com/quand-les-agents-realisent-de-plus-en-plus-comment-lequipe-doit-elle-evoluer",
+      "pubDate": "2026-12-03T16:56:25.000Z",
+      "source": "Octo Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Product Management",
+        "DevOps",
+        "Cloud",
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "65a88983a509",
+      "title": "School of Product 2026_L’intelligence de créer, le goût de choisir ",
+      "description": "",
+      "link": "https://blog.octo.com/school-of-product-2026_lintelligence-de-creer-le-gout-de-choisir",
+      "pubDate": "2026-12-03T13:23:10.000Z",
+      "source": "Octo Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Product Management",
+        "DevOps",
+        "Cloud",
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f9dfbb78fb82",
+      "title": "School of Product 2026 : Parcoursup, CAF, France Travail... quand les algorithmes décident pour nous",
+      "description": "Quand on pense algorithme, on pense assez spontanément à Tinder, aux recommandations de Netflix ou à notre fil d'actualité Instagram. Mais que se passe-t-il lorsque ces algorithmes servent à orienter des étudiants, à attribuer des aides sociales ou à sélectionner des dossiers à contrôler ?",
+      "link": "https://blog.octo.com/octo-article-de-blog-27",
+      "pubDate": "2026-12-03T11:44:10.000Z",
+      "source": "Octo Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Product Management",
+        "DevOps",
+        "Cloud",
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "e05263176970",
+      "title": "Mon blog Hugo sur AT Protocol : ce que l'article de Julien ne vous dit pas",
+      "description": "TL;DR Ce blog est maintenant publié sur AT Protocol (le protocole de Bluesky) via le format standard.site, grâce à la CLI sequoia. Je me suis basé sur l’excellent article de mon copain Julien Wittouck, que je vous conseille de lire en premier, car je ne vais pas tout redire. Un blog WordPress…",
+      "link": "https://blog.zwindler.fr/2026/12/03/blog-at-protocol-standard-site-sequoia/",
+      "pubDate": "2026-12-03T11:00:00.000Z",
+      "source": "Zwindler's Reflection",
+      "sourceUrl": "https://blog.zwindler.fr/index.xml",
+      "categories": [
+        "DevOps",
+        "Cloud",
+        "Programmation"
+      ],
+      "image": "https://blog.zwindler.fr/2026/12/standard-reader-zwindler.webp",
+      "type": "blog"
+    },
+    {
+      "id": "932d50a4ddb1",
+      "title": "Le mode worker de FrankenPHP sur une vieille API PHP : les deux verrous à lever avant la bascule",
+      "description": "Le 23 novembre, Benjamin Eberlei, fondateur de Tideways, a publié ZTS is the future of PHP. Sa conclusion : PHP compilé en mode thread-safe (ZTS) devrait devenir la norme, et les images Docker officielles ont déjà franchi le pas : depuis PHP 8.6, elles sont construites en ZTS par défaut…",
+      "link": "https://jolicode.com/blog/le-mode-worker-de-frankenphp-sur-une-vieille-api-php-les-deux-verrous-a-lever-avant-la-bascule",
+      "pubDate": "2026-12-03T08:42:00.000Z",
+      "source": "JoliCode",
+      "sourceUrl": "https://jolicode.com/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://jolicode.com//media/original/2026/frankenphp/canary.fr.svg",
+      "type": "blog"
+    },
+    {
+      "id": "3a8cacab5b34",
+      "title": "La lucidité comme architecture - Joel GOMEZ CABALLE & Bastien JAILLOT - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5755-la-lucidite-comme-architecture Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP :…",
+      "link": "https://www.youtube.com/watch?v=lvM8P-BpHl0",
+      "pubDate": "2026-12-03T06:01:16.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/lvM8P-BpHl0/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "lvM8P-BpHl0"
+    },
+    {
+      "id": "78ba4a2ec5dd",
+      "title": "PHP Défensif : Arrêtez de faire confiance, défendez votre code ! - Thomas DUTRION - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5805-php-defensif-arretez-de-faire-confiance-defendez-votre-code Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour…",
+      "link": "https://www.youtube.com/watch?v=BcF6nlRmTto",
+      "pubDate": "2026-12-03T06:00:38.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/BcF6nlRmTto/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "BcF6nlRmTto"
+    },
+    {
+      "id": "ae9a4c260b14",
+      "title": "Back to basics : une introduction aux certificats",
+      "description": "Photo de Ahmet Safa Türkyılmaz sur Unsplash Résumé Je travaille depuis maintenant pratiquement un an pour Teralab autour de l’identité numérique décentralisée. J’aimerais faire une série d’articles à propos de ce sujet, mais je me suis aperçu dernièrement que les certificats que nous côtoyons tous…",
+      "link": "https://david.drugeon-hamon.bzh/blog/2026/11/back-to-basics-certificats/",
+      "pubDate": "2026-12-03T00:00:00.000Z",
+      "source": "David Drugeon-Hamon",
+      "sourceUrl": "https://david.drugeon-hamon.bzh/index.xml",
+      "categories": [
+        "DevOps",
+        "Cloud",
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "7e70459c48ba",
       "title": "School of Product 2026 : Le pari AI de Zefir, ce qui a vraiment changé",
       "description": "Chloé Lemarié, Senior PM, raconte l’implémentation de l’IA chez Zefir, ce qui a marché, ce qui a échoué, et l’évolution de son métier de Product Manager.",
