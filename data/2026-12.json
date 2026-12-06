@@ -2,6 +2,40 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "21651e28bf90",
+      "title": "Au-delà du « livre bleu » : le défi des processus métier distribués",
+      "description": "Si le Domain-Driven Design (DDD) fait partie de vos approches pour explorer un problème, tant sur le plan organisationnel que sur celui de la conception logicielle, il existe un sujet qui mérite d’être approfondi et qui n’est pas explicitement traité dans le célèbre « livre bleu » d’Eric Evans : la…",
+      "link": "https://blog.octo.com/au-dela-du-livre-bleu--le-defi-des-processus-metier-distribues",
+      "pubDate": "2026-12-06T07:54:10.000Z",
+      "source": "Octo Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Product Management",
+        "DevOps",
+        "Cloud",
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "6563fd7f8d34",
+      "title": "Sous le capot du protocole MCP : codons un serveur en PHP pur - Amaury BOUCHARD - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5663-sous-le-capot-du-protocole-mcp-codons-un-serveur-en-php-pur Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour…",
+      "link": "https://www.youtube.com/watch?v=2KGy8kPb9yg",
+      "pubDate": "2026-12-06T06:00:33.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/2KGy8kPb9yg/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "2KGy8kPb9yg"
+    },
+    {
       "id": "f2a1b1ab6bfd",
       "title": "ORM : Puissance, pièges et bonnes pratiques pour une couche données maîtrisée - Stéphane HULARD",
       "description": "Forum PHP 2026 - Plus d'informations sur cette conférence : https://afup.org/talks/5799-orm-puissance-pieges-et-bonnes-pratiques-pour-une-couche-donnees-maitrisee Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des…",
