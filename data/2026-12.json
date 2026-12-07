@@ -2,6 +2,86 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "f3234f28f105",
+      "title": "Laravel débarque sur Rust et Go ?",
+      "description": "🔗 Article : https://grafikart.fr/blog/laravel-go-rust La semaine dernière, Laravel a fait une annonce surprise avec la sortie de 2 nouvelles versions du framework : Laravel Go & Laravel Rust. L'objectif est de transposer la philosophie de Laravel sur des langages compilés plus stricts avec des…",
+      "link": "https://www.youtube.com/watch?v=Xa2qOTzD9qs",
+      "pubDate": "2026-12-07T14:00:25.000Z",
+      "source": "Grafikart (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCj_iGliGCkLcHSZ8eqVNPDQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/Xa2qOTzD9qs/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "Xa2qOTzD9qs"
+    },
+    {
+      "id": "2c3b142908dd",
+      "title": "D'un Design Sprint à une organisation Produit : l'aventure Louis Vuitton",
+      "description": "Comment Louis Vuitton a créé une organisation Produit à partir d’un Design Sprint, en conciliant agilité, impact et scale.",
+      "link": "https://blog.octo.com/dun-design-sprint-a-une-organisation-produit--laventure-louis-vuitton",
+      "pubDate": "2026-12-07T11:25:10.000Z",
+      "source": "Octo Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Product Management",
+        "DevOps",
+        "Cloud",
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "bf85749e6e2a",
+      "title": "10 situations de travail banales qui peuvent devenir un enfer avec un handicap invisible - C.CHAUMET",
+      "description": "Charlotte CHAUMET - Forum PHP 2026 Plus d'informations sur cette conférence : https://afup.org/talks/5730-10-situations-de-travail-banales-qui-peuvent-devenir-un-enfer-avec-un-handicap-invisible Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité :…",
+      "link": "https://www.youtube.com/watch?v=bXgshmFcupc",
+      "pubDate": "2026-12-07T06:00:35.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/bXgshmFcupc/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "bXgshmFcupc"
+    },
+    {
+      "id": "6a6ab6aab1cb",
+      "title": "Arthur, développeur chez Elao",
+      "description": "",
+      "link": "https://www.elao.com/blog/elao/arthur-developpeur",
+      "pubDate": "2026-12-07T00:00:00.000Z",
+      "source": "Elao",
+      "sourceUrl": "https://www.elao.com/blog/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "103a894f0606",
+      "title": "Laya AI, un \"system one decision model\" open source",
+      "description": "Il y a quelque temps, on a beaucoup parlé de Jev, un modèle d’intelligence artificielle qui permet de prendre des décisions, rapidement et à faible coût, au lieu de générer du texte. Je me suis intéressé à ce type de modèle dans le cadre d’un projet que je développe. Bien que le modèle soit peu…",
+      "link": "https://www.jdecool.fr/blog/2026/12/07/laya-ai-un-system-one-decision-model-open-source-comme-alternative-locale-a-jev.html",
+      "pubDate": "2026-12-06T23:00:00.000Z",
+      "source": "Jérémy Decool",
+      "sourceUrl": "https://www.jdecool.fr/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "21651e28bf90",
       "title": "Au-delà du « livre bleu » : le défi des processus métier distribués",
       "description": "Si le Domain-Driven Design (DDD) fait partie de vos approches pour explorer un problème, tant sur le plan organisationnel que sur celui de la conception logicielle, il existe un sujet qui mérite d’être approfondi et qui n’est pas explicitement traité dans le célèbre « livre bleu » d’Eric Evans : la…",
@@ -34,6 +114,23 @@
       "image": "https://i.ytimg.com/vi/2KGy8kPb9yg/maxresdefault.jpg",
       "type": "youtube",
       "videoId": "2KGy8kPb9yg"
+    },
+    {
+      "id": "06b7e43d6e07",
+      "title": "Obsidian au centre, des bots autour : mon setup d'agents avec Orca, Claude Code et Tailscale",
+      "description": "Onze bots Claude gravitent autour de mon second cerveau Obsidian : ils le lisent pour comprendre et l'alimentent pour se souvenir. Ils proposent, je décide. Le pro sur le Mac aux heures de bureau, le perso sur un VPS, Tailscale pour relier le tout.",
+      "link": "https://yoandev.co/mon-setup-agents-orca-mac-vps",
+      "pubDate": "2026-12-06T00:00:00.000Z",
+      "source": "YoanDev",
+      "sourceUrl": "https://yoandev.co/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA"
+      ],
+      "image": "https://yoandev.co/img/mon-setup-agents-orca-mac-vps.webp",
+      "type": "blog"
     },
     {
       "id": "f2a1b1ab6bfd",
@@ -446,6 +543,21 @@
         "Programmation",
         "DevOps",
         "IA"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "743a3b916f7c",
+      "title": "Ne pas tout relire ne veut pas dire ne plus rien relire",
+      "description": "La grande question du moment: avec l’IA, faut-il encore faire des revues de code humaines et manuelles? Beaucoup répondront que non. Mais personnellement, je ne serais pas aussi catégorique.",
+      "link": "https://www.jdecool.fr/blog/2026/12/02/ne-pas-tout-relire-ne-veut-pas-dire-ne-plus-rien-relire.html",
+      "pubDate": "2026-12-01T23:00:00.000Z",
+      "source": "Jérémy Decool",
+      "sourceUrl": "https://www.jdecool.fr/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web"
       ],
       "image": null,
       "type": "blog"
