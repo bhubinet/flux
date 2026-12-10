@@ -1477,6 +1477,23 @@
       "type": "blog"
     },
     {
+      "id": "8192e09c7508",
+      "title": "Claude Code sur un projet Symfony : le guide de prise en main pour votre équipe",
+      "description": "Claude Code est l’agent de code d’Anthropic. Depuis l’application de bureau, un IDE ou le terminal, il lit le dépôt, modifie des fichiers, lance des commandes et vérifie son travail en exécutant vos tests. La documentation officielle explique très bien comment l’installer et le configurer. Cet…",
+      "link": "https://les-tilleuls.coop/blog/claude-code-symfony-prise-en-main",
+      "pubDate": "2026-11-10T14:00:44.000Z",
+      "source": "Les-Tilleuls.coop",
+      "sourceUrl": "https://les-tilleuls.coop/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "Cloud",
+        "IA"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "2f1714a0cd01",
       "title": "Mise en place de Ntfy : un point d'entrée unique pour toutes vos notifications",
       "description": "Alertes éparpillées entre mails, Telegram et applis dédiées ? Un serveur Ntfy auto-hébergé réunit tout et vous laisse décider de leur destination.",

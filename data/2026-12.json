@@ -2,6 +2,54 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "4d423e2e3570",
+      "title": "Que faire face à l’IA ?",
+      "description": "Dans le cadre du lancement de la revue L’Intégrale, je signe ce papier « Que faire de l’IA ? » dans la rubrique Géopolitique de l’IA. Aux côtés notamment de Valentin Goujon et Evgeny Morozov. Et grâce aux précieuses remarques Que faire face à l’IA ? first appeared on Mais où va le Web.",
+      "link": "https://maisouvaleweb.fr/que-faire-face-a-lia/",
+      "pubDate": "2026-12-10T15:24:42.000Z",
+      "source": "Mais où va le Web",
+      "sourceUrl": "https://maisouvaleweb.fr/feed/",
+      "categories": [
+        "IA",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "59d230a293ef",
+      "title": "Enclave : lancer Claude Code les yeux fermés",
+      "description": "Les agents IA nous demandent sans cesse la permission d’exécuter des commandes, et relire chacune d’elles finit par coûter plus",
+      "link": "https://blog.zenika.com/2026/12/10/enclave-lancer-claude-code-les-yeux-fermes/",
+      "pubDate": "2026-12-10T09:15:09.000Z",
+      "source": "Zenika",
+      "sourceUrl": "https://blog.zenika.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA",
+        "DevOps"
+      ],
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f642.png",
+      "type": "blog"
+    },
+    {
+      "id": "8051c8e92042",
+      "title": "Lightning-talks - Equipe AFUP - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5853-lightning-talks Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP :…",
+      "link": "https://www.youtube.com/watch?v=7lRhhWH9twI",
+      "pubDate": "2026-12-10T06:00:24.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/7lRhhWH9twI/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "7lRhhWH9twI"
+    },
+    {
       "id": "67f2da1c8b12",
       "title": "Geotrek-admin-mobile : la gestion des données Geotrek arrive sur le terrain",
       "description": "Geotrek-admin-mobile (GTAM) est dispo­nible !",
@@ -83,6 +131,36 @@
       "type": "podcast",
       "audioUrl": "https://audio.audiomeans.fr/file/jnKxuEOkpA/1b1d24ba-a0ee-46b7-8ba2-19d409e54a3c.mp3?_=1796734829",
       "duration": "01:00:22"
+    },
+    {
+      "id": "020aa5bcbecd",
+      "title": "Vingt-cinq scénarios, zéro écriture perdue : le bilan du chantier haute disponibilité de Maintenant sur OpenSVC",
+      "description": "Début octobre, l’article sur le premier banc haute disponibilité de Maintenant se terminait par cinq choses à faire : écrire le mode SQLite sur volume répliqué, prouver que rien n’est écrit hors du volume de service, finir les pannes partielles, montrer que les résultats se reproduisent, et écrire…",
+      "link": "https://kolapsis.com/blog/maintenant-ha-opensvc-bilan/",
+      "pubDate": "2026-12-09T00:00:00.000Z",
+      "source": "Kolapsis (Benjamin Touchard)",
+      "sourceUrl": "https://kolapsis.com/index.xml",
+      "categories": [
+        "Programmation",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "0d4e8637c607",
+      "title": "Et si l'IA nous obligeait à repenser nos organisations ?",
+      "description": "Dans ma dernière publication, je parlais du binôme PO/développeur comme réponse à l’accélération apportée par l’IA. En y réfléchissant, je crois que la taille des équipes n’est que la partie visible du problème.",
+      "link": "https://www.jdecool.fr/blog/2026/12/09/et-si-l-ia-nous-obligeait-a-repenser-nos-organisations.html",
+      "pubDate": "2026-12-08T23:00:00.000Z",
+      "source": "Jérémy Decool",
+      "sourceUrl": "https://www.jdecool.fr/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
     },
     {
       "id": "3cf3b2580703",
@@ -179,6 +257,22 @@
       "image": "https://i.ytimg.com/vi/UQDZT-RMyxU/maxresdefault.jpg",
       "type": "youtube",
       "videoId": "UQDZT-RMyxU"
+    },
+    {
+      "id": "d040755fdd7a",
+      "title": "☕️ Java à l'ère de l'IA 🤖 - partie 7 : agents (1/2)",
+      "description": "Never send a human to do a machine's job. ©Agent Smith",
+      "link": "https://philippart-s.github.io/blog/2026-12-08-java-and-ai-part7/",
+      "pubDate": "2026-12-08T00:00:00.000Z",
+      "source": "Ourson's Blog (Stéphane Philippart)",
+      "sourceUrl": "https://philippart-s.github.io/blog/rss.xml",
+      "categories": [
+        "Programmation",
+        "DevOps",
+        "IA"
+      ],
+      "image": null,
+      "type": "blog"
     },
     {
       "id": "f3234f28f105",
