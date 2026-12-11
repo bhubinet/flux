@@ -2,6 +2,55 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "3dad37a651d8",
+      "title": "Souveraineté numérique à l'ère de l'IA - Quentin ADAM - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5842-souverainete-numerique-a-l-ere-de-l-ia Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain…",
+      "link": "https://www.youtube.com/watch?v=GexpxOb24qc",
+      "pubDate": "2026-12-11T06:01:37.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/GexpxOb24qc/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "GexpxOb24qc"
+    },
+    {
+      "id": "07e4df02797e",
+      "title": "L'énergie, de la thermodynamique à la physique quantique - Marc LACHIÈZE-REY - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5861-l-energie-de-la-thermodynamique-a-la-physique-quantique Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le…",
+      "link": "https://www.youtube.com/watch?v=R7w6SRYcHAQ",
+      "pubDate": "2026-12-11T06:00:19.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/R7w6SRYcHAQ/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "R7w6SRYcHAQ"
+    },
+    {
+      "id": "fcb0c123efb0",
+      "title": "Agents IA : les équipes de dev ont adopté l'outil, pas encore le métier",
+      "description": "La moitié des équipes de dev voient la relecture ralentir depuis l'arrivée de l'IA. Un test gratuit de maturité IA et une étude publique, mise à jour au fil des réponses, confirment ce que je voyais sur le terrain.",
+      "link": "https://yoandev.co/equipes-dev-agents-ia-etude",
+      "pubDate": "2026-12-11T00:00:00.000Z",
+      "source": "YoanDev",
+      "sourceUrl": "https://yoandev.co/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA"
+      ],
+      "image": "https://yoandev.co/img/equipes-dev-agents-ia-etude.webp",
+      "type": "blog"
+    },
+    {
       "id": "4d423e2e3570",
       "title": "Que faire face à l’IA ?",
       "description": "Dans le cadre du lancement de la revue L’Intégrale, je signe ce papier « Que faire de l’IA ? » dans la rubrique Géopolitique de l’IA. Aux côtés notamment de Valentin Goujon et Evgeny Morozov. Et grâce aux précieuses remarques Que faire face à l’IA ? first appeared on Mais où va le Web.",
