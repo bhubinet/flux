@@ -2,6 +2,22 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "141d5c28b784",
+      "title": "Ce que coûte vraiment `return new Response()` - Mathias ARLAUD -Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5768-ce-que-coute-vraiment-return-new-response Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain…",
+      "link": "https://www.youtube.com/watch?v=RO92zS8PU5A",
+      "pubDate": "2026-12-12T06:00:03.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/RO92zS8PU5A/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "RO92zS8PU5A"
+    },
+    {
       "id": "3dad37a651d8",
       "title": "Souveraineté numérique à l'ère de l'IA - Quentin ADAM - Forum PHP 2026",
       "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5842-souverainete-numerique-a-l-ere-de-l-ia Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain…",
