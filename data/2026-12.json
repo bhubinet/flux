@@ -2,6 +2,39 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "d7edd34722c0",
+      "title": "Le runtime PHP dont je rêve - Nicolas GREKAS - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5851-le-runtime-php-dont-je-reve Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP :…",
+      "link": "https://www.youtube.com/watch?v=O5-AJ3joR6A",
+      "pubDate": "2026-12-13T06:00:25.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/O5-AJ3joR6A/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "O5-AJ3joR6A"
+    },
+    {
+      "id": "2c595b7aeb9d",
+      "title": "Software factory IA : une squad de bots Orca code une feature de A à Z",
+      "description": "Une issue GitHub en entrée, une release en sortie. Entre les deux, dix bots Claude orchestrés par Orca écrivent la spec, les tests et le code, se relisent et livrent, et s'arrêtent quand une décision revient à un humain. Présentation d'Agentic Squad, un kit open source, et mise en place pas à pas.",
+      "link": "https://yoandev.co/agentic-squad-software-factory-ia",
+      "pubDate": "2026-12-13T00:00:00.000Z",
+      "source": "YoanDev",
+      "sourceUrl": "https://yoandev.co/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA"
+      ],
+      "image": "https://yoandev.co/img/agentic-squad-software-factory-ia.webp",
+      "type": "blog"
+    },
+    {
       "id": "141d5c28b784",
       "title": "Ce que coûte vraiment `return new Response()` - Mathias ARLAUD -Forum PHP 2026",
       "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5768-ce-que-coute-vraiment-return-new-response Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain…",
@@ -64,6 +97,22 @@
         "IA"
       ],
       "image": "https://yoandev.co/img/equipes-dev-agents-ia-etude.webp",
+      "type": "blog"
+    },
+    {
+      "id": "0e9d1f35b84a",
+      "title": "☕️ Java à l'ère de l'IA 🤖 - partie 8 : agents (2/2)",
+      "description": "Choice. The problem is choice. ©Neo",
+      "link": "https://philippart-s.github.io/blog/2026-12-11-java-and-ai-part8/",
+      "pubDate": "2026-12-11T00:00:00.000Z",
+      "source": "Ourson's Blog (Stéphane Philippart)",
+      "sourceUrl": "https://philippart-s.github.io/blog/rss.xml",
+      "categories": [
+        "Programmation",
+        "DevOps",
+        "IA"
+      ],
+      "image": null,
       "type": "blog"
     },
     {
