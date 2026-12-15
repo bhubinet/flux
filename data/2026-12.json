@@ -2,6 +2,53 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "1341f1110497",
+      "title": "L'usine à vulnérabilités, v2 : ACP, OpenCode Go, et la fin de la dépendance au fournisseur",
+      "description": "TL;DR Suite de l’usine à findings : le flux métier (planification, audit, admission, repro, contre-expertise, gate humain) n’a pas changé. Ce qui a changé, c’est toute la couche qui le fait tourner. Les workers ne sont plus des sessions Devin qu’un hook relance en boucle : un seul worker générique…",
+      "link": "https://blog.zwindler.fr/2026/12/15/usine-agentique-v2-acp/",
+      "pubDate": "2026-12-15T21:35:58.000Z",
+      "source": "Zwindler's Reflection",
+      "sourceUrl": "https://blog.zwindler.fr/index.xml",
+      "categories": [
+        "DevOps",
+        "Cloud",
+        "Programmation"
+      ],
+      "image": "https://blog.zwindler.fr/2026/12/usine_findings_acp_v2.webp",
+      "type": "blog"
+    },
+    {
+      "id": "a5e504010a9e",
+      "title": "Manifeste AI-DLC v2 : les dix principes de la méthode",
+      "description": "En 2025, AWS a publié l'AI-DLC, une méthode de développement logiciel pensée autour de l'IA, puis aidlc-workflows, un framework qui la fait tourner dans les agents de code. En juillet 2026, la v2 de ce framework a fait bien plus que faire évoluer les workflows : elle réécrit en partie la méthode.…",
+      "link": "https://www.media.thiga.co/manifeste-ai-dlc-v2",
+      "pubDate": "2026-12-15T11:50:06.000Z",
+      "source": "Thiga",
+      "sourceUrl": "https://www.media.thiga.co/rss.xml",
+      "categories": [
+        "Product Management",
+        "IA"
+      ],
+      "image": "https://www.media.thiga.co/hubfs/Article%20AI%20DLC%20v2.png",
+      "type": "blog"
+    },
+    {
+      "id": "ccad1b9c79cb",
+      "title": "Au-delà d'AbstractVoter, domptez vos permissions et stratégies d'accès Symfony - Marilena RUFFELAERE",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5788-au-dela-d-abstractvoter-domptez-vos-permissions-et-strategies-d-acces-symfony Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des…",
+      "link": "https://www.youtube.com/watch?v=-ZoH2k7h_uM",
+      "pubDate": "2026-12-15T06:00:31.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/-ZoH2k7h_uM/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "-ZoH2k7h_uM"
+    },
+    {
       "id": "abfb270e1c5f",
       "title": "Du Software Craftsmanship à l’artisanat logiciel augmenté",
       "description": "Les dernières générations de modèles d'intelligence artificielle ébranlent profondément le sentiment d'utilité des développeurs. Face à la qualité croissante du code généré et à l'autonomie des agents, une question existentielle émerge : quelle sera demain la place du développeur dans la…",
@@ -114,6 +161,22 @@
       "image": "https://i.ytimg.com/vi/RO92zS8PU5A/maxresdefault.jpg",
       "type": "youtube",
       "videoId": "RO92zS8PU5A"
+    },
+    {
+      "id": "85c18a980aa5",
+      "title": "76 secondes.",
+      "description": "Un agent de test a visé le vrai serveur de Hex. Mais aussi : Claude interdit en cryptanalyse, Nano Banana 3 et Exa à 7 milliards de dollars",
+      "link": "https://codecodecoders.substack.com/p/76-secondes",
+      "pubDate": "2026-12-11T14:52:53.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!tRWe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F61e73a7b-a4d6-4b02-a0f0-37a9f73e1c61_2912x1632.png",
+      "type": "blog"
     },
     {
       "id": "3dad37a651d8",
@@ -665,6 +728,22 @@
         "DevOps"
       ],
       "image": "https://blog.ippon.fr/content/images/2026/12/Gemini_Generated_Image_6jfw8n6jfw8n6jfw.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "441cd5bc1053",
+      "title": "IMPORTANT.",
+      "description": "Et 4 autres réflexes Claude Code qui freinent Opus 5.5 + le prompt pour tout repenser",
+      "link": "https://codecodecoders.substack.com/p/important",
+      "pubDate": "2026-12-04T09:11:50.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!rIu1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F80c2fe6c-fc1a-47ae-a0b8-ffd08b2b1dc0_2912x1632.png",
       "type": "blog"
     },
     {
