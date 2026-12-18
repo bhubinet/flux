@@ -2,6 +2,52 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "aafa11ae1420",
+      "title": "La FFC choisit Geotrek pour structurer et valoriser son offre cyclable à l’échelle nationale",
+      "description": "La Fédé­ra­tion Fran­çaise de Cyclisme (FFC) occupe une place centrale dans le réfé­ren­ce­ment et la label­li­sa­tion des sites et espaces de pratique du vélo en France.",
+      "link": "https://makina-corpus.com/logiciel-libre/la-ffc-choisit-geotrek-pour-structurer-et-valoriser-son-offre-cyclable",
+      "pubDate": "2026-12-18T09:29:32.000Z",
+      "source": "Makina Corpus",
+      "sourceUrl": "https://makina-corpus.com/rss",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f8cdf60fac96",
+      "title": "FrankenPHP & Worker Mode : Mon application Symfony est-elle vraiment prête ? - Kévin MARTINS",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5668-frankenphp-worker-mode-mon-application-symfony-est-elle-vraiment-prete Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des…",
+      "link": "https://www.youtube.com/watch?v=Z2dJvDs68g4",
+      "pubDate": "2026-12-18T06:00:34.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/Z2dJvDs68g4/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "Z2dJvDs68g4"
+    },
+    {
+      "id": "6ed5df300644",
+      "title": "Faut-il encore acheter ce que l'IA permet de construire ?",
+      "description": "L’éternel dilemme du “build vs buy”: faut-il construire une solution sur-mesure ou intégrer une solution existante? J’ai personnellement toujours considéré qu’il ne fallait construire que ce qui est réellement différenciant dans le produit que l’on propose. Mais l’IA secoue mes convictions.",
+      "link": "https://www.jdecool.fr/blog/2026/12/18/faut-il-encore-acheter-ce-que-l-ia-permet-de-construire.html",
+      "pubDate": "2026-12-17T23:00:00.000Z",
+      "source": "Jérémy Decool",
+      "sourceUrl": "https://www.jdecool.fr/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "465b6bc916fc",
       "title": "Liens Tech - Décembre 2026",
       "description": "Décembre : un outil de test et suivi de vitesse réseau, un concepteur visuel d'architectures réseau, une plateforme de sauvegarde chiffrée, un outil de gestion de projet, un tracker nutrition et fitness et une veille cybersécurité française, avec une liste d'apps macOS open source en bonus.",
