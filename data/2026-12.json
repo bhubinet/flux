@@ -2,6 +2,38 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "3a2c3f501d34",
+      "title": "La review qu'on aurait dû faire depuis toujours : la review à l'ère des agents IA -  Gaël CRISPYN",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5705-la-review-qu-on-aurait-du-faire-depuis-toujours-reprendre-sa-place-de-reviewer-humain-a-l-ere-des-agents-ia Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous…",
+      "link": "https://www.youtube.com/watch?v=Z9EkGavdLuQ",
+      "pubDate": "2026-12-21T06:00:20.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/Z9EkGavdLuQ/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "Z9EkGavdLuQ"
+    },
+    {
+      "id": "98693eec771e",
+      "title": "IA frugale : la meilleure IA est celle qu'on n'utilise pas - Lucile MOTHIRON - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5840-ia-frugale-la-meilleure-ia-est-celle-qu-on-n-utilise-pas Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le…",
+      "link": "https://www.youtube.com/watch?v=r2qJr0bbcxM",
+      "pubDate": "2026-12-20T18:00:13.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/r2qJr0bbcxM/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "r2qJr0bbcxM"
+    },
+    {
       "id": "2b275a1e8f7b",
       "title": "Architecturer un assistant IA en PHP : deux ans de décisions, d'erreurs et d'améliorations M.BENHAÏM",
       "description": "Michaël BENHAÏM - Forum PHP 2026 Plus d'informations sur cette conférence : https://afup.org/talks/5738-architecturer-un-assistant-ia-en-php-deux-ans-de-decisions-d-erreurs-et-d-ameliorations Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité :…",
