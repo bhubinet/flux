@@ -2,6 +2,54 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "6466d662edf8",
+      "title": "Keynote de cloture - Equipe AFUP - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5848-keynote-de-cloture Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP :…",
+      "link": "https://www.youtube.com/watch?v=v66ibe4d9HY",
+      "pubDate": "2026-12-24T06:01:26.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/v66ibe4d9HY/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "v66ibe4d9HY"
+    },
+    {
+      "id": "29302dc585cc",
+      "title": "L’IA dans l’image : La mort du réel ou le moment qu’on attendait toutes et tous ? - Niels ACKERMANN",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5841-l-ia-dans-l-image-la-mort-du-reel-ou-le-moment-qu-on-attendait-toutes-et-tous Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des…",
+      "link": "https://www.youtube.com/watch?v=qFKgnWI1s8c",
+      "pubDate": "2026-12-24T06:00:30.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/qFKgnWI1s8c/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "qFKgnWI1s8c"
+    },
+    {
+      "id": "1ae68c4d0d4d",
+      "title": "Galinette : le harnais de mon usine à vulnérabilités passe en open source",
+      "description": "TL;DR Chose promise, chose due : comme annoncé à la fin de l’article précédent, je passe en open source le code de mon harnais galinette (github.com/zwindler/galinette). Galinette, c’est donc un harnais minimal et runtime-agnostique pour LLM (testé avec opencode, Vibe de Mistral et devin) pour…",
+      "link": "https://blog.zwindler.fr/2026/12/23/galinette-harnais-usine-vulnerabilites/",
+      "pubDate": "2026-12-23T11:00:00.000Z",
+      "source": "Zwindler's Reflection",
+      "sourceUrl": "https://blog.zwindler.fr/index.xml",
+      "categories": [
+        "DevOps",
+        "Cloud",
+        "Programmation"
+      ],
+      "image": "https://blog.zwindler.fr/2026/12/galinette-logo.avif",
+      "type": "blog"
+    },
+    {
       "id": "b0009c315216",
       "title": "Le progrès réside dans les BC Breaks - Gina BANYARD - Forum PHP 2026",
       "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5773-le-progres-reside-dans-les-bc-breaks Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement…",
@@ -16,6 +64,21 @@
       "image": "https://i.ytimg.com/vi/ejzVxt9rfSw/maxresdefault.jpg",
       "type": "youtube",
       "videoId": "ejzVxt9rfSw"
+    },
+    {
+      "id": "8604befa2044",
+      "title": "Un script Bash pour transformer un LLM en \"system one model\"",
+      "description": "Dans mon dernier billet, j’ai reproduit le fonctionnement d’un system one model avec Claude Code et Codex. Mais tout restait manuel. Pour me faciliter la vie, je me suis attaqué à la mise en place d’un script générique qui prend une requête au format Jev et qui me retourne une réponse formatée…",
+      "link": "https://www.jdecool.fr/blog/2026/12/23/un-script-bash-pour-transformer-un-llm-en-system-one-model.html",
+      "pubDate": "2026-12-22T23:00:00.000Z",
+      "source": "Jérémy Decool",
+      "sourceUrl": "https://www.jdecool.fr/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
     },
     {
       "id": "601666ec1f58",
