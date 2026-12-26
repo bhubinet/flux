@@ -2,6 +2,23 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "56e520e2d47d",
+      "title": "Ma veille de fin d'année 2026 (1/2) : quand écrire du code ne coûte plus rien",
+      "description": "Je me rappelle du film WarGames sorti en 1983 qui montre à l’écran l’intrusion d’un jeune pirate informatique dans un supercalculateur militaire qui simule des guerres nucléaires. Pensant jouer à un jeu vidéo, le pirate a failli déclencher une troisième guerre mondiale nucléaire. À cette époque,…",
+      "link": "https://david.drugeon-hamon.bzh/blog/2026/12/veille-fin-annee/",
+      "pubDate": "2026-12-25T00:00:00.000Z",
+      "source": "David Drugeon-Hamon",
+      "sourceUrl": "https://david.drugeon-hamon.bzh/index.xml",
+      "categories": [
+        "DevOps",
+        "Cloud",
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "6466d662edf8",
       "title": "Keynote de cloture - Equipe AFUP - Forum PHP 2026",
       "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5848-keynote-de-cloture Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP :…",
